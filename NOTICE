@@ -1,0 +1,6 @@
+SkillDevelopment
+
+An independent Rust implementation of the skill-creator workflow idea for OpenCode. No source code from the original project was copied; the implementation is written from scratch.
+
+Third-party Rust crates keep their own licenses; see Cargo.lock and the
+crate metadata in the offline registry.
